@@ -10,7 +10,7 @@ Analysis of a merged food delivery dataset using Python and Pandas. This project
   - `Food_Delivery_Analysis_QA.ipynb`
 
 ## Requirements
-- Python 3.x
+- Python 3.12
 - See `requirements.txt`
 
 ## Setup
