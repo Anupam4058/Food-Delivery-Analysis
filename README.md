@@ -1,6 +1,6 @@
 # Food Delivery Analysis
 
-Analysis of a merged food delivery dataset using Python and Pandas. This project includes data preparation and a QA-style analysis notebook with verified answers.
+This Analysis of food delivery dataset using Python and Pandas is my Submission for Innomatics Research Lab online hackathon. This project includes data preparation and a QA-style analysis notebook with verified answers.
 
 ## Contents
 - Data sources: `orders.csv`, `users.json`, `restaurants.sql`
